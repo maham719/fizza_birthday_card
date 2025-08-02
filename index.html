@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Birthday Card for Maham</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #fffaf0, #fdf6e3);
+      font-family: 'Georgia', serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .card {
+      background: #fffefc;
+      border: 3px solid #d4af37;
+      padding: 40px;
+      max-width: 600px;
+      border-radius: 16px;
+      text-align: center;
+      box-shadow: 0 0 30px rgba(212, 175, 55, 0.3);
+      animation: fadeIn 2s ease-in-out;
+      position: relative;
+      z-index: 2;
+    }
+
+    .card h1 {
+      color: #3e3e3e;
+      font-size: 36px;
+      margin-bottom: 10px;
+      animation: fadeIn 2s ease 0.5s both;
+    }
+
+    .card p {
+      color: #4b4b4b;
+      font-size: 18px;
+      line-height: 1.6;
+      margin: 10px 0;
+      animation: fadeIn 2s ease 1s both;
+    }
+
+    .card em {
+      color: #7a5c1d;
+      font-style: italic;
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+
+    .fancy-line {
+      font-size: 26px;
+      color: #b8860b;
+      margin: 20px 0;
+      animation: fadeIn 2s ease 0.8s both;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 5px #d4af37; }
+      to { text-shadow: 0 0 15px #d4af37; }
+    }
+
+    /* Sparkles */
+    .sparkle {
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      background: #ffd700;
+      border-radius: 50%;
+      opacity: 0.7;
+      animation: sparkle 3s linear infinite;
+    }
+
+    .sparkle:nth-child(1) {
+      top: 20%;
+      left: 10%;
+      animation-delay: 0s;
+    }
+
+    .sparkle:nth-child(2) {
+      top: 50%;
+      left: 90%;
+      animation-delay: 1s;
+    }
+
+    .sparkle:nth-child(3) {
+      top: 80%;
+      left: 30%;
+      animation-delay: 2s;
+    }
+
+    .sparkle:nth-child(4) {
+      top: 60%;
+      left: 70%;
+      animation-delay: 1.5s;
+    }
+
+    @keyframes sparkle {
+      0% { transform: scale(1); opacity: 0.6; }
+      50% { transform: scale(1.5); opacity: 1; }
+      100% { transform: scale(1); opacity: 0.6; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sparkle"></div>
+  <div class="sparkle"></div>
+  <div class="sparkle"></div>
+  <div class="sparkle"></div>
+
+  <div class="card">
+    <div class="fancy-line">❁ ❃ ❋</div>
+    <h1>Happy Birthday, Maham! 🎉</h1>
+    <p>You are truly the most graceful and supportive soul in our class. Your presence brings warmth, your words offer strength, and your friendship is a gift I deeply cherish.</p>
+    <p>Whether it’s your gentle smile or the way you uplift everyone around you, you make a difference in the most beautiful way.</p>
+    <p>On your special day, I wish you nothing but pure happiness, endless success, and all the love the world has to offer. May this year unfold countless blessings and keep that golden heart of yours forever glowing.</p>
+    <p><em>Keep shining, beautiful.</em></p>
+    <div class="fancy-line">❁ ❃ ❋</div>
+  </div>
+</body>
+</html>
